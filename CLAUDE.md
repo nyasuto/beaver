@@ -13,13 +13,13 @@ Beaver Astro + TypeScript project guidance for Claude Code (claude.ai/code)
 **最重要ルール: Claude Codeは以下の操作を決して行ってはいけません**
 
 ### 🔴 絶対禁止事項
-1. **Pull Requestのマージ** - ユーザーのみが判断・実行する
-2. **Issueのクローズ** - ユーザーのみが判断・実行する  
-3. **ブランチの削除** - ユーザーのみが判断・実行する
+1. **Issueのクローズ** - ユーザーのみが判断・実行する  
+2. **ブランチの削除** - ユーザーのみが判断・実行する
 
 ### ✅ Claude Codeが実行可能な操作
 - リリースの作成
 - Pull Requestの作成
+- Pull Requestのマージ（ユーザーが依頼・承認したもので、CIがすべて通っている場合に限る）
 - Issueの作成
 - ブランチの作成
 - コミットの作成とプッシュ
@@ -36,7 +36,7 @@ Beaver Astro + TypeScript project guidance for Claude Code (claude.ai/code)
 2. 品質チェック実行 (`npm run quality`)
 3. 変更をコミット
 4. **Pull Request作成** (絶対に忘れてはいけない)
-5. ⚠️ **ユーザーによる承認・マージ待ち** (Claude Codeはマージしない)
+5. ⚠️ **ユーザーによる承認待ち** (承認後、CIがすべて通っていればClaude Codeがマージしてよい)
 
 ### PR作成チェックリスト
 - [ ] すべてのコード変更が完了している
@@ -44,7 +44,7 @@ Beaver Astro + TypeScript project guidance for Claude Code (claude.ai/code)
 - [ ] 適切なブランチ名になっている
 - [ ] PR説明が適切に記載されている
 - [ ] 関連するIssueが参照されている
-- [ ] ユーザーに承認・マージを依頼
+- [ ] ユーザーに承認を依頼（承認後はClaude Codeがマージしてよい）
 
 ## 🏗 AI-First Design Principles
 
